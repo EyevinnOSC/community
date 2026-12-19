@@ -61,10 +61,10 @@ Our platform is trusted by leading organizations including:
 
 Ready to transform your infrastructure? Get started today:
 
-- **[Deploy Now](https://app.osaas.io)** - Start your free trial
+- **[Deploy Now](https://cloud.liivo.ai/)** - Start your free trial
 - **[Documentation](https://docs.osaas.io)** - Complete user guides
 - **[Community Forum](https://github.com/EyevinnOSC/community/discussions)** - Get help and share ideas
-- **[Visit OSaaS.io](https://www.osaas.io)** - Learn more about our platform
+- **[Visit OSaaS.io](https://www.liivo.ai/)** - Learn more about our platform
 
 ## 💡 For Open Source Creators
 
